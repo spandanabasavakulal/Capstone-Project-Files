@@ -1,0 +1,8 @@
+1. Dataset source:
+https://github.com/spMohanty/PlantVillage-Dataset
+
+2. Dataset source:
+https://github.com/pratikkayal/PlantDoc-Dataset
+
+3. Use Open-Meteo:
+https://open-meteo.com/
